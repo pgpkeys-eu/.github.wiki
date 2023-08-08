@@ -2,10 +2,10 @@ There are several public keyservers available that do not support SKS (or PKS) a
 
 ## HKP keyservers
 
-The following keyservers support HKP and can be used directly by most clients:
+The following keyservers support [HKP](https://tools.ietf.org/html/draft-shaw-openpgp-hkp-00) and can be used directly by most clients:
 
-* https://keys.openpgp.org (also supports VKS)
-* https://keys.mailvelope.com
+* https://keys.openpgp.org (also supports non-standard API)
+* https://keys.mailvelope.com (also supports non-standard API)
 * https://api.protonmail.ch
 
 ## Non-HKP servers
