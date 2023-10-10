@@ -1,4 +1,4 @@
-There are several public keyservers available that do not support SKS (or PKS) and therefore do not synchronise with each other.
+There are several public keyservers available that do not support the SKS protocol (or the earlier PKS protocol) and therefore do not synchronise with each other.
 
 ## HKP keyservers
 
