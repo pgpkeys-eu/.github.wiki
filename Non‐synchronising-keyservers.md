@@ -7,6 +7,7 @@ The following keyservers support [HKP](https://tools.ietf.org/html/draft-shaw-op
 * https://keys.openpgp.org (also supports its own API)
 * https://keys.mailvelope.com (also supports its own API)
 * https://api.protonmail.ch
+* https://github.com/u1f35c/onak
 
 ## Non-HKP servers
 
